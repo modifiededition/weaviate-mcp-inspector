@@ -1,0 +1,14 @@
+[project]
+name = "weaviate-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "ipython>=9.8.0",
+    "mcp>=1.24.0",
+    "nest-asyncio>=1.6.0",
+    "openai>=2.13.0",
+    "weaviate-client==3.19.2",
+]
